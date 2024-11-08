@@ -1,0 +1,11 @@
+See on hobidelehe wiki leht. 
+
+Hobide lehe struktuur on järgmine:
+* Pealeht
+  - mõned julgustavad sõnad, mis julgustavad hobide võtmist ja arendamist
+  - link ja pilt kahe hobi kohta
+  - mäng mis valib kasutaja vastuste järgi talle parima hobi
+* Ironmani tuvustav vaheleht
+* Fotograafiat tutvustav vaheleht
+
+Meie lehed on loodud ise, infot on otsistud allikatest nagu Stack Overflow ning ideid ja koodi on nõustatud tekstirobotitega nagu [OpenAI ChatGPT](https://openai.com/chatgpt/overview/) ja sellel põhinev [GitHub Copilot](https://github.com/features/copilot) 
