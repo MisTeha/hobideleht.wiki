@@ -8,4 +8,4 @@ Hobide lehe struktuur on järgmine:
 * Ironmani tuvustav vaheleht
 * Fotograafiat tutvustav vaheleht
 
-Meie lehed on loodud ise, infot on otsistud allikatest nagu Stack Overflow ning ideid ja koodi on nõustatud tekstirobotitega nagu [OpenAI ChatGPT](https://openai.com/chatgpt/overview/) ja sellel põhinev [GitHub Copilot](https://github.com/features/copilot) 
+Meie lehed on loodud ise, infot on otsistud allikatest nagu Stack Overflow ning ideid ja koodi on nõustatud tekstirobotitega nagu [OpenAI ChatGPT](https://openai.com/chatgpt/overview/) ja sellel põhinev [GitHub Copilot](https://github.com/features/copilot).
