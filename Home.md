@@ -1,4 +1,6 @@
-See on hobidelehe wiki leht. 
+See on veebilehe projekti nimega "hobideleht" wiki leht.
+
+Projekt loodi sissejuhatus erialasse kursuse raames. Projekti valmis ajavahemikus 4.11.2024 - 30.11.2024,
 
 Hobide lehe struktuur on järgmine:
 * Pealeht
