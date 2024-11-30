@@ -1,6 +1,6 @@
 See on veebilehe projekti nimega "hobideleht" wiki leht.
 
-Projekt loodi sissejuhatus erialasse kursuse raames. Projekti valmis ajavahemikus 4.11.2024 - 30.11.2024,
+Projekt valmis sissejuhatus erialasse kursuse raames ajavahemikus 4.11.2024 – 02.12.2024. Projekti eesmärk oli luua veebileht, mis koosneb järgmistest osadest: Pealeht, mis tutvustab hobisid ja selgitab, miks need on olulised. Kaks alamlehte, mis keskenduvad konkreetsetele hobidele – fotograafiale ja Ironmanile. Iga lehekülje lõi üks projekti autoritest, eesmärgiga julgustada kõiki osalejaid iseseisvalt HTML-i, CSS-i ja JavaScripti katsetama ja oma oskusi arendama.
 
 Hobide lehe struktuur on järgmine:
 * Pealeht
