@@ -10,6 +10,15 @@ Hobide lehe struktuur on järgmine:
   - link ja pilt kahe hobi kohta
   - mäng mis valib kasutaja vastuste järgi talle parima hobi
 * Ironmani tuvustav vaheleht
+  - 
+  - 
+  -
 * Fotograafiat tutvustav vaheleht
+  - tutvustav tekst
+  - piltide slideshow fotograafiast
+  - tekst: Fotograafia tüübid
+  - tekst: Fotograafia eelised
+  - tekst: Fotograafiaga alustamine (youtube aken, mis õpetab fotograafia aluseid)
+  - tekst: Fotograafia kui sotsiaalne tegevus
 
 Lehe loomisel otsisime küsimustele vastuseid allikatest nagu Stack Overflow ning saime ideid ja parandasime koodi tekstirobotite abil, nagu näiteks [OpenAI ChatGPT](https://openai.com/chatgpt/overview/) ja sellel põhinev [GitHub Copilot](https://github.com/features/copilot).
