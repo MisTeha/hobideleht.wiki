@@ -1,4 +1,4 @@
-See on veebilehe projekti nimega "hobideleht" wiki leht.
+See on veebilehe projekti nimega "hobideleht" wiki leht. Veebileht on üleval kodu.ut.ee lehel. Vaata [siia](https://kodu.ut.ee/~ukumihkel/)!
 
 Projekti eesmärk on tutvustada inimestele hobide tähtsust ja nende positiivset mõju igapäevaelule. Tuues välja ka kaks näidet hobidest, mille kaudu saab esile tuua, kuidas erinevad hobid pakuvad erinevaid kogemusi.
 
