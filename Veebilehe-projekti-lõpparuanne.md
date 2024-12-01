@@ -6,3 +6,9 @@ Positiivsed:
 
 Negatiivsed:
  - Kui aga hakkasime valminud lehekülgi kokku panema ja süvenesime veebilehe rühmatöö tingimustele, märkasime, et lehekülgede stiilid erinesid oluliselt ja me ei loonud ühtset tervikut. Mõistsime, et olime projekti algfaasis jätnud stiili tingimused täpsustamata. Selle tulemusena tuli meil viimastel päevadel oma koodi kohandada ja ühtlustada, et saavutada visuaalselt harmooniline ja professionaalne lõpptulemus.
+
+Mida võtame kaasa:
+ - Effektiivne kommunkatsioon: rühmatöös on oluline pidev suhtlus, et näha projekti arengut ja arutada järgmiseid samme.
+ - Täpsem planeerimine: Projekti algfaasis tuleb lisaks tööjaotusele läbi arutada ka kõik ülejäänud elemendid, et lõpptulemus oleks ühtne.
+ - Kogemus meeskonnatööst: Suutsime edukalt koos valmis teha projekti ning see kogemus õpetas meid oma rolle täitma ja üksteist toetama.
+ - Paindlikkus ja probleemilahendus: Õppisime, et ootamatud takistused on osa protsessist ning nende lahendamine vahepeal nõuab kiiret kohandumist ja koostööd.
