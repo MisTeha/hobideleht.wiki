@@ -5,15 +5,15 @@ Projekti eesmärk on tutvustada inimestele hobide tähtsust ja nende positiivset
 Projekt valmis sissejuhatus erialasse kursuse raames ajavahemikus 4.11.2024 – 02.12.2024. Projekti eesmärk oli luua veebileht, mis koosneb järgmistest osadest: Pealeht, mis tutvustab hobisid ja selgitab, miks need on olulised. Kaks alamlehte, mis keskenduvad konkreetsetele hobidele – fotograafiale ja triatlonile. Iga lehekülje lõi üks projekti autoritest, eesmärgiga julgustada kõiki osalejaid iseseisvalt HTML-i, CSS-i ja JavaScripti katsetama ja oma oskusi arendama.
 
 Hobidelehe struktuur on järgmine:
-* Pealeht
+* Pealeht (tegi Uku)
   - mõned julgustavad sõnad, mis julgustavad hobide võtmist ja arendamist
   - link ja pilt kahe hobi kohta
   - mäng mis valib kasutaja vastuste järgi talle parima hobi
-* Triatloni tuvustav vaheleht
+* Triatloni tuvustav vaheleht (tegi Aleksei)
   - Triatlonit tutvustavad pildid: millele hiirega peale minnes pilt suureneb 
   - tekst: miks hobi on tähtis igapäevases elus?
   - tekst: Eeskuju
-* Fotograafiat tutvustav vaheleht
+* Fotograafiat tutvustav vaheleht (tegi Markkus)
   - tutvustav tekst
   - piltide slideshow fotograafiast
   - tekst: Fotograafia tüübid
